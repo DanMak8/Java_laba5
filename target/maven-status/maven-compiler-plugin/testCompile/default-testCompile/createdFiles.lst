@@ -1,0 +1,3 @@
+com\example\reflection\InjectorTest.class
+com\example\reflection\InjectorTest$NonExistentInterface.class
+com\example\reflection\InjectorTest$ObjectWithNonAnnotatedFields.class
